@@ -1,0 +1,3 @@
+Welcome to the c-basic-codes wiki!
+
+All type of basic code are available here for starting or learning c...
